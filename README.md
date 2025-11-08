@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Mock E-Com Cart — Vibe Commerce Screening
 
 This repo contains a small full-stack shopping cart demo (React frontend + Node/Express backend + SQLite DB).
@@ -27,3 +28,6 @@ API endpoints:
 - POST /api/checkout { name, email, cartItems }
 
 See server/README.md and client/README.md for more details.
+=======
+# E-COM
+>>>>>>> b7225f7b8caf370a5f74081a8d108aa68647b994
